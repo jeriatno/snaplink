@@ -1,0 +1,12 @@
+{
+    "name": "shortnener",
+    "version": "1.0.0",
+    "workspaces": [
+        "packages/*"
+    ],
+    "scripts": {
+        "dev": "bun run --filter \"*\" dev",
+        "backend": "bun run --cwd packages/backend dev",
+        "frontend": "bun run --cwd packages/frontend dev"
+    }
+}
